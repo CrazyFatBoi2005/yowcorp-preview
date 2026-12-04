@@ -1,0 +1,236 @@
+[
+  {
+    "slug": "music-avenue-9b35d296",
+    "title": "Music Avenue",
+    "niche": "Музыкальные инструменты",
+    "tagline": "Каталог инструментов и оборудования",
+    "url": "/yowcorp-preview/demo/music-avenue-9b35d296/",
+    "preview_url": "/yowcorp-preview/demo/music-avenue-9b35d296/og.png",
+    "id": 1
+  },
+  {
+    "slug": "tselinny-6cce4c17",
+    "title": "Целинный",
+    "niche": "Культура",
+    "tagline": "Центр современной культуры в Алматы",
+    "url": "/yowcorp-preview/demo/tselinny-6cce4c17/",
+    "preview_url": "/yowcorp-preview/demo/tselinny-6cce4c17/og.png",
+    "id": 2
+  },
+  {
+    "slug": "yestoday-86a0eb3d",
+    "title": "YESTODAY",
+    "niche": "Косметика",
+    "tagline": "Каталог корейской косметики",
+    "url": "/yowcorp-preview/demo/yestoday-86a0eb3d/",
+    "preview_url": "/yowcorp-preview/demo/yestoday-86a0eb3d/og.png",
+    "id": 3
+  },
+  {
+    "slug": "proto-web-app-03dce582",
+    "title": "Жулдыз Гафарова",
+    "niche": "Персональный сайт",
+    "tagline": "Прототип сайта бизнес-стратега",
+    "url": "/yowcorp-preview/demo/proto-web-app-03dce582/",
+    "preview_url": "/yowcorp-preview/demo/proto-web-app-03dce582/portrait.webp",
+    "id": 4
+  },
+  {
+    "slug": "architecture-1-0914b380",
+    "title": "Пропорция",
+    "niche": "Архитектурное бюро",
+    "tagline": "Архитектура частных домов и интерьеров — от эскиза до авторского надзора",
+    "url": "/yowcorp-preview/demo/architecture-1-0914b380/",
+    "preview_url": "/yowcorp-preview/demo/architecture-1-0914b380/og.png",
+    "id": 5
+  },
+  {
+    "slug": "autoservice-1-70db6759",
+    "title": "Гараж 27",
+    "niche": "Автосервис",
+    "tagline": "Чиним честно и в срок",
+    "url": "/yowcorp-preview/demo/autoservice-1-70db6759/",
+    "preview_url": "/yowcorp-preview/demo/autoservice-1-70db6759/og.png",
+    "id": 6
+  },
+  {
+    "slug": "barbershop-1-2c696d6d",
+    "title": "Бритва и Ко",
+    "niche": "Барбершоп",
+    "tagline": "Стрижём ровно с 2016 года",
+    "url": "/yowcorp-preview/demo/barbershop-1-2c696d6d/",
+    "preview_url": "/yowcorp-preview/demo/barbershop-1-2c696d6d/og.png",
+    "id": 7
+  },
+  {
+    "slug": "beauty-1-8067211c",
+    "title": "Лепесток",
+    "niche": "Салон красоты",
+    "tagline": "Красота без суеты",
+    "url": "/yowcorp-preview/demo/beauty-1-8067211c/",
+    "preview_url": "/yowcorp-preview/demo/beauty-1-8067211c/og.png",
+    "id": 8
+  },
+  {
+    "slug": "ceramics-1-cbc57274",
+    "title": "Обжиг",
+    "niche": "Керамическая студия",
+    "tagline": "Мастер-классы на гончарном круге и посуда ручной работы",
+    "url": "/yowcorp-preview/demo/ceramics-1-cbc57274/",
+    "preview_url": "/yowcorp-preview/demo/ceramics-1-cbc57274/og.png",
+    "id": 9
+  },
+  {
+    "slug": "cleaning-1-8f15c6be",
+    "title": "Чистый дом",
+    "niche": "Клининг",
+    "tagline": "Уборка квартир с фиксированной ценой",
+    "url": "/yowcorp-preview/demo/cleaning-1-8f15c6be/",
+    "preview_url": "/yowcorp-preview/demo/cleaning-1-8f15c6be/og.png",
+    "id": 10
+  },
+  {
+    "slug": "coffee-1-a83cd6fb",
+    "title": "Зерно и Горы",
+    "niche": "Кофейня",
+    "tagline": "Свежая обжарка каждую неделю",
+    "url": "/yowcorp-preview/demo/coffee-1-a83cd6fb/",
+    "preview_url": "/yowcorp-preview/demo/coffee-1-a83cd6fb/og.png",
+    "id": 11
+  },
+  {
+    "slug": "dental-1-1d996779",
+    "title": "Белая Улыбка",
+    "niche": "Стоматология",
+    "tagline": "Лечим без боли и страха",
+    "url": "/yowcorp-preview/demo/dental-1-1d996779/",
+    "preview_url": "/yowcorp-preview/demo/dental-1-1d996779/og.png",
+    "id": 12
+  },
+  {
+    "slug": "detailing-1-74bb69c4",
+    "title": "Графит",
+    "niche": "Детейлинг",
+    "tagline": "Защита и уход за кузовом и салоном автомобиля в закрытом боксе",
+    "url": "/yowcorp-preview/demo/detailing-1-74bb69c4/",
+    "preview_url": "/yowcorp-preview/demo/detailing-1-74bb69c4/og.png",
+    "id": 13
+  },
+  {
+    "slug": "fitness-1-e5d7afb0",
+    "title": "Форма",
+    "niche": "Фитнес-клуб",
+    "tagline": "Тренируйся с удовольствием",
+    "url": "/yowcorp-preview/demo/fitness-1-e5d7afb0/",
+    "preview_url": "/yowcorp-preview/demo/fitness-1-e5d7afb0/og.png",
+    "id": 14
+  },
+  {
+    "slug": "flowers-1-bf6b6f89",
+    "title": "Флёр",
+    "niche": "Цветочный магазин",
+    "tagline": "Цветы, которые говорят за вас",
+    "url": "/yowcorp-preview/demo/flowers-1-bf6b6f89/",
+    "preview_url": "/yowcorp-preview/demo/flowers-1-bf6b6f89/og.png",
+    "id": 15
+  },
+  {
+    "slug": "hotel-1-d32bd485",
+    "title": "Арча",
+    "niche": "Бутик-отель",
+    "tagline": "Двенадцать номеров в тихом центре Алматы с видом на горы",
+    "url": "/yowcorp-preview/demo/hotel-1-d32bd485/",
+    "preview_url": "/yowcorp-preview/demo/hotel-1-d32bd485/og.png",
+    "id": 16
+  },
+  {
+    "slug": "jewelry-1-fe74827b",
+    "title": "Огранка",
+    "niche": "Ювелирная мастерская",
+    "tagline": "Украшения ручной работы из золота и серебра — по вашему эскизу или из коллекции",
+    "url": "/yowcorp-preview/demo/jewelry-1-fe74827b/",
+    "preview_url": "/yowcorp-preview/demo/jewelry-1-fe74827b/og.png",
+    "id": 17
+  },
+  {
+    "slug": "law-1-54e4fb9e",
+    "title": "Прецедент",
+    "niche": "Юридическая компания",
+    "tagline": "Юридическая защита бизнеса и частных клиентов: договоры, споры, сделки",
+    "url": "/yowcorp-preview/demo/law-1-54e4fb9e/",
+    "preview_url": "/yowcorp-preview/demo/law-1-54e4fb9e/og.png",
+    "id": 18
+  },
+  {
+    "slug": "patisserie-1-0f2da54b",
+    "title": "Мильфей",
+    "niche": "Кондитерская",
+    "tagline": "Французские десерты и торты на заказ на натуральных сливках",
+    "url": "/yowcorp-preview/demo/patisserie-1-0f2da54b/",
+    "preview_url": "/yowcorp-preview/demo/patisserie-1-0f2da54b/og.png",
+    "id": 19
+  },
+  {
+    "slug": "perfume-1-3c4f1df3",
+    "title": "Шлейф",
+    "niche": "Парфюмерия",
+    "tagline": "Нишевая парфюмерия и подбор аромата с консультантом",
+    "url": "/yowcorp-preview/demo/perfume-1-3c4f1df3/",
+    "preview_url": "/yowcorp-preview/demo/perfume-1-3c4f1df3/og.png",
+    "id": 20
+  },
+  {
+    "slug": "pilates-1-bff2d8be",
+    "title": "Ось",
+    "niche": "Студия пилатеса",
+    "tagline": "Пилатес на реформерах в мини-группах до четырёх человек",
+    "url": "/yowcorp-preview/demo/pilates-1-bff2d8be/",
+    "preview_url": "/yowcorp-preview/demo/pilates-1-bff2d8be/og.png",
+    "id": 21
+  },
+  {
+    "slug": "pizza-1-411d56d5",
+    "title": "Пицца Мама",
+    "niche": "Пиццерия",
+    "tagline": "Горячая пицца за 40 минут",
+    "url": "/yowcorp-preview/demo/pizza-1-411d56d5/",
+    "preview_url": "/yowcorp-preview/demo/pizza-1-411d56d5/og.png",
+    "id": 22
+  },
+  {
+    "slug": "restaurant-1-d6a68a9b",
+    "title": "Дастархан Сити",
+    "niche": "Ресторан",
+    "tagline": "Казахская кухня как дома",
+    "url": "/yowcorp-preview/demo/restaurant-1-d6a68a9b/",
+    "preview_url": "/yowcorp-preview/demo/restaurant-1-d6a68a9b/og.png",
+    "id": 23
+  },
+  {
+    "slug": "spa-1-cce6ffa6",
+    "title": "Тишина",
+    "niche": "Спа-центр",
+    "tagline": "Спа-ритуалы, массаж и хаммам в центре города",
+    "url": "/yowcorp-preview/demo/spa-1-cce6ffa6/",
+    "preview_url": "/yowcorp-preview/demo/spa-1-cce6ffa6/og.png",
+    "id": 24
+  },
+  {
+    "slug": "vet-1-fa1f9156",
+    "title": "Лапа",
+    "niche": "Ветклиника",
+    "tagline": "Лечим бережно, как своих",
+    "url": "/yowcorp-preview/demo/vet-1-fa1f9156/",
+    "preview_url": "/yowcorp-preview/demo/vet-1-fa1f9156/og.png",
+    "id": 25
+  },
+  {
+    "slug": "yoga-1-8442283e",
+    "title": "Прана",
+    "niche": "Студия йоги",
+    "tagline": "Йога для тех, кто никогда не пробовал",
+    "url": "/yowcorp-preview/demo/yoga-1-8442283e/",
+    "preview_url": "/yowcorp-preview/demo/yoga-1-8442283e/og.png",
+    "id": 26
+  }
+]

@@ -1,0 +1,99 @@
+/* hours-live — часы работы со статусом «открыто сейчас». Своё, без внешних источников. */
+.w-hours-live {
+  --w-hours-live-open: var(--w-open, #1f9d55);
+  --w-hours-live-closed: var(--w-closed, #c2410c);
+  --w-hours-live-state: var(--w-hours-live-open);
+  color: var(--w-fg, #17181c);
+  font-family: var(--w-font-text, system-ui, sans-serif);
+  display: grid;
+  gap: .9rem;
+  max-width: 34rem;
+}
+.w-hours-live.is-closed { --w-hours-live-state: var(--w-hours-live-closed); }
+.w-hours-live.is-soon { --w-hours-live-state: var(--w-soon, #d97706); }
+.w-hours-live-status {
+  margin: 0;
+  display: inline-flex;
+  align-items: center;
+  gap: .65rem;
+  justify-self: start;
+  padding: .55rem 1.1rem .55rem .9rem;
+  border-radius: 999px;
+  border: 1px solid color-mix(in srgb, var(--w-fg, #17181c) 16%, transparent);
+  font-family: var(--w-font-display, inherit);
+  font-size: clamp(1rem, 2.6vw, 1.25rem);
+  line-height: 1.2;
+}
+.w-hours-live-dot {
+  flex: none;
+  width: .7rem;
+  height: .7rem;
+  border-radius: 50%;
+  background: var(--w-fg, #17181c);
+  opacity: .35;
+}
+.js .w-hours-live.is-ready .w-hours-live-dot { background: var(--w-hours-live-state); opacity: 1; box-shadow: 0 0 0 0 var(--w-hours-live-state); }
+.js .w-hours-live.is-open .w-hours-live-dot { animation: w-hours-live-pulse 2s ease-out infinite; }
+.w-hours-live-every { white-space: nowrap; font-family: var(--w-font-text, inherit); font-size: .8em; opacity: .6; }
+.w-hours-live-text b { font-weight: 700; color: var(--w-hours-live-state); }
+
+.w-hours-live-week {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: .3rem;
+}
+.w-hours-live-day {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: .15rem;
+  padding: .5rem .15rem;
+  border-radius: .6rem;
+  background: color-mix(in srgb, var(--w-fg, #17181c) 6%, transparent);
+  font-size: .78rem;
+  line-height: 1.2;
+  text-align: center;
+  min-width: 0;
+}
+.w-hours-live-day b { font-weight: 600; font-size: .85rem; }
+.w-hours-live-day span { opacity: .7; overflow-wrap: anywhere; }
+.w-hours-live-day[data-closed] span { opacity: .45; }
+.w-hours-live-day.is-today { background: var(--w-fg, #17181c); color: var(--w-bg, #fff); }
+.w-hours-live-day.is-today span { opacity: .85; }
+
+/* Шкала сегодняшнего дня: 0–24 ч, закрашено рабочее время, метка «сейчас» */
+.w-hours-live-bar {
+  position: relative;
+  height: .4rem;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--w-fg, #17181c) 10%, transparent);
+}
+.w-hours-live-bar i {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  border-radius: inherit;
+  background: color-mix(in srgb, var(--w-hours-live-state) 55%, transparent);
+}
+.w-hours-live-bar i.is-now {
+  width: .2rem;
+  top: -.3rem;
+  bottom: -.3rem;
+  background: var(--w-fg, #17181c);
+  transform: translateX(-50%);
+}
+.w-hours-live-scale { display: flex; justify-content: space-between; font-size: .7rem; opacity: .5; margin-top: -.5rem; font-variant-numeric: tabular-nums; }
+
+/* Одинаковый график — одна строка, без полоски недели */
+.w-hours-live.is-uniform .w-hours-live-week { display: none; }
+
+@keyframes w-hours-live-pulse {
+  0% { box-shadow: 0 0 0 0 color-mix(in srgb, var(--w-hours-live-state) 60%, transparent); }
+  70%, 100% { box-shadow: 0 0 0 .55rem transparent; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .js .w-hours-live.is-open .w-hours-live-dot { animation: none; }
+}

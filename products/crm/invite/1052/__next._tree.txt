@@ -1,0 +1,2 @@
+:HL["/yowcorp-preview/products/crm/_next/static/chunks/2gdke5qfk4ig7.css","style"]
+0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"(auth)","param":null,"prefetchHints":4192,"slots":{"children":{"name":"invite","param":null,"prefetchHints":4192,"slots":{"children":{"name":"token","param":{"type":"d","key":"1052","siblings":[]},"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}}}}}},"staleTime":300,"buildId":"SY3Cmz-11XMXKU6Ba3j8P"}

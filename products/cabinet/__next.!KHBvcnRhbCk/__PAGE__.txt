@@ -1,0 +1,26 @@
+1:"$Sreact.fragment"
+2:I[8912,["/yowcorp-preview/products/cabinet/_next/static/chunks/3rj3c1wz_r_4d.js","/yowcorp-preview/products/cabinet/_next/static/chunks/2_pmbpop6aez0.js","/yowcorp-preview/products/cabinet/_next/static/chunks/0szgkh2_5k519.js","/yowcorp-preview/products/cabinet/_next/static/chunks/0rhp46q76vh68.js"],"default"]
+3:I[97367,["/yowcorp-preview/products/cabinet/_next/static/chunks/3rj3c1wz_r_4d.js","/yowcorp-preview/products/cabinet/_next/static/chunks/2_pmbpop6aez0.js"],"OutletBoundary"]
+4:"$Sreact.suspense"
+8:I[97367,["/yowcorp-preview/products/cabinet/_next/static/chunks/3rj3c1wz_r_4d.js","/yowcorp-preview/products/cabinet/_next/static/chunks/2_pmbpop6aez0.js"],"ViewportBoundary"]
+9:I[97367,["/yowcorp-preview/products/cabinet/_next/static/chunks/3rj3c1wz_r_4d.js","/yowcorp-preview/products/cabinet/_next/static/chunks/2_pmbpop6aez0.js"],"MetadataBoundary"]
+a:I[27201,["/yowcorp-preview/products/cabinet/_next/static/chunks/3rj3c1wz_r_4d.js","/yowcorp-preview/products/cabinet/_next/static/chunks/2_pmbpop6aez0.js"],"IconMark"]
+c:I[55537,["/yowcorp-preview/products/cabinet/_next/static/chunks/3rj3c1wz_r_4d.js","/yowcorp-preview/products/cabinet/_next/static/chunks/2_pmbpop6aez0.js","/yowcorp-preview/products/cabinet/_next/static/chunks/0szgkh2_5k519.js"],"PortalShell"]
+d:I[39756,["/yowcorp-preview/products/cabinet/_next/static/chunks/3rj3c1wz_r_4d.js","/yowcorp-preview/products/cabinet/_next/static/chunks/2_pmbpop6aez0.js"],"default"]
+e:I[37457,["/yowcorp-preview/products/cabinet/_next/static/chunks/3rj3c1wz_r_4d.js","/yowcorp-preview/products/cabinet/_next/static/chunks/2_pmbpop6aez0.js"],"default"]
+f:I[29306,["/yowcorp-preview/products/cabinet/_next/static/chunks/3rj3c1wz_r_4d.js","/yowcorp-preview/products/cabinet/_next/static/chunks/2_pmbpop6aez0.js","/yowcorp-preview/products/cabinet/_next/static/chunks/3c1qnzy69f83p.js"],"default"]
+11:I[2534,["/yowcorp-preview/products/cabinet/_next/static/chunks/3rj3c1wz_r_4d.js","/yowcorp-preview/products/cabinet/_next/static/chunks/2_pmbpop6aez0.js"],"THEME_SCRIPT"]
+12:I[83960,["/yowcorp-preview/products/cabinet/_next/static/chunks/3rj3c1wz_r_4d.js","/yowcorp-preview/products/cabinet/_next/static/chunks/2_pmbpop6aez0.js"],"DemoBanner"]
+13:I[44636,["/yowcorp-preview/products/cabinet/_next/static/chunks/3rj3c1wz_r_4d.js","/yowcorp-preview/products/cabinet/_next/static/chunks/2_pmbpop6aez0.js"],"Providers"]
+:HL["/yowcorp-preview/products/cabinet/_next/static/chunks/1tmur2p8d3nun.css","style"]
+7:X
+0:{"buildId":"KpT57PY5-gCkED2FYk2wn","data":[{"rsc":["$","$1","c",{"children":[["$","$L2",null,{}],[["$","script","script-0",{"src":"/yowcorp-preview/products/cabinet/_next/static/chunks/0rhp46q76vh68.js","async":true}]],["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":"$@6","staleTime":"$7","varyParams":null},{"rsc":["$","$1","h",{"children":[null,["$","$L8",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","div",null,{"hidden":true,"children":["$","$L9",null,{"children":["$","$4",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Обзор — Кабинет клиента"}],["$","meta","1",{"name":"description","content":"Портал для клиентов компании: проекты, счета, документы, заявки"}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"icon","href":"/yowcorp-preview/products/cabinet/favicon.ico?favicon.2vob68tjqpejf.ico","sizes":"256x256","type":"image/x-icon"}],["$","$La","4",{}]]}]}]}],null]}],"isPartial":"$@b","staleTime":"$7","varyParams":null},{"rsc":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/yowcorp-preview/products/cabinet/_next/static/chunks/0szgkh2_5k519.js","async":true}]],["$","$Lc",null,{"children":["$","$Ld",null,{"parallelRouterKey":"children","template":["$","$Le",null,{}],"notFound":[["$","$Lf",null,{}],[]]}]}]]}],"isPartial":"$@10","staleTime":"$7","varyParams":null},{"rsc":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/yowcorp-preview/products/cabinet/_next/static/chunks/1tmur2p8d3nun.css","precedence":"next"}],["$","script","script-0",{"src":"/yowcorp-preview/products/cabinet/_next/static/chunks/3rj3c1wz_r_4d.js","async":true}],["$","script","script-1",{"src":"/yowcorp-preview/products/cabinet/_next/static/chunks/2_pmbpop6aez0.js","async":true}]],["$","html",null,{"lang":"ru","suppressHydrationWarning":true,"children":[["$","head",null,{"children":["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$11"}}]}],["$","body",null,{"className":"min-h-dvh antialiased","children":[["$","$L12",null,{}],["$","$L13",null,{"children":["$","$Ld",null,{"parallelRouterKey":"children","template":["$","$Le",null,{}],"notFound":[["$","$Lf",null,{}],[]]}]}]]}]]}]]}],"isPartial":"$@14","staleTime":"$7","varyParams":null}],"isUpgradeableISRFallback":false,"a":"$@15","rootVaryParams":null,"needsRuntimeRequest":"$@16"}
+5:null
+7:300
+16:true
+7:C
+15:0
+b:"$undefined"
+10:"$undefined"
+14:"$undefined"
+6:"$undefined"

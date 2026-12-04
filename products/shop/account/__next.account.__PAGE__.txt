@@ -1,0 +1,27 @@
+1:"$Sreact.fragment"
+2:"$Sreact.suspense"
+3:I[33650,["/yowcorp-preview/products/shop/_next/static/chunks/2wbgylte8fdk3.js","/yowcorp-preview/products/shop/_next/static/chunks/0up473pgwhbx_.js","/yowcorp-preview/products/shop/_next/static/chunks/1o8ytfw8n1ouk.js","/yowcorp-preview/products/shop/_next/static/chunks/1d92f-a3302ky.js"],"default"]
+4:I[97367,["/yowcorp-preview/products/shop/_next/static/chunks/2wbgylte8fdk3.js","/yowcorp-preview/products/shop/_next/static/chunks/0up473pgwhbx_.js","/yowcorp-preview/products/shop/_next/static/chunks/1o8ytfw8n1ouk.js"],"OutletBoundary"]
+8:I[97367,["/yowcorp-preview/products/shop/_next/static/chunks/2wbgylte8fdk3.js","/yowcorp-preview/products/shop/_next/static/chunks/0up473pgwhbx_.js","/yowcorp-preview/products/shop/_next/static/chunks/1o8ytfw8n1ouk.js"],"ViewportBoundary"]
+9:I[97367,["/yowcorp-preview/products/shop/_next/static/chunks/2wbgylte8fdk3.js","/yowcorp-preview/products/shop/_next/static/chunks/0up473pgwhbx_.js","/yowcorp-preview/products/shop/_next/static/chunks/1o8ytfw8n1ouk.js"],"MetadataBoundary"]
+a:I[27201,["/yowcorp-preview/products/shop/_next/static/chunks/2wbgylte8fdk3.js","/yowcorp-preview/products/shop/_next/static/chunks/0up473pgwhbx_.js","/yowcorp-preview/products/shop/_next/static/chunks/1o8ytfw8n1ouk.js"],"IconMark"]
+c:I[39756,["/yowcorp-preview/products/shop/_next/static/chunks/2wbgylte8fdk3.js","/yowcorp-preview/products/shop/_next/static/chunks/0up473pgwhbx_.js","/yowcorp-preview/products/shop/_next/static/chunks/1o8ytfw8n1ouk.js"],"default"]
+d:I[37457,["/yowcorp-preview/products/shop/_next/static/chunks/2wbgylte8fdk3.js","/yowcorp-preview/products/shop/_next/static/chunks/0up473pgwhbx_.js","/yowcorp-preview/products/shop/_next/static/chunks/1o8ytfw8n1ouk.js"],"default"]
+10:I[2534,["/yowcorp-preview/products/shop/_next/static/chunks/2wbgylte8fdk3.js","/yowcorp-preview/products/shop/_next/static/chunks/0up473pgwhbx_.js","/yowcorp-preview/products/shop/_next/static/chunks/1o8ytfw8n1ouk.js"],"THEME_SCRIPT"]
+11:I[83960,["/yowcorp-preview/products/shop/_next/static/chunks/2wbgylte8fdk3.js","/yowcorp-preview/products/shop/_next/static/chunks/0up473pgwhbx_.js","/yowcorp-preview/products/shop/_next/static/chunks/1o8ytfw8n1ouk.js"],"DemoBanner"]
+12:I[44636,["/yowcorp-preview/products/shop/_next/static/chunks/2wbgylte8fdk3.js","/yowcorp-preview/products/shop/_next/static/chunks/0up473pgwhbx_.js","/yowcorp-preview/products/shop/_next/static/chunks/1o8ytfw8n1ouk.js"],"Providers"]
+13:I[29306,["/yowcorp-preview/products/shop/_next/static/chunks/2wbgylte8fdk3.js","/yowcorp-preview/products/shop/_next/static/chunks/0up473pgwhbx_.js","/yowcorp-preview/products/shop/_next/static/chunks/1o8ytfw8n1ouk.js","/yowcorp-preview/products/shop/_next/static/chunks/2rmluxsu3_t5b.js"],"default"]
+:HL["/yowcorp-preview/products/shop/_next/static/chunks/2948xfirlg3d2.css","style"]
+7:X
+f:X
+f:C
+0:{"buildId":"TkiyTESLpTnO2R0hfSMW4","data":[{"rsc":["$","$1","c",{"children":[["$","$2",null,{"children":["$","$L3",null,{}]}],[["$","script","script-0",{"src":"/yowcorp-preview/products/shop/_next/static/chunks/1d92f-a3302ky.js","async":true}]],["$","$L4",null,{"children":["$","$2",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":"$@6","staleTime":"$7","varyParams":null},{"rsc":["$","$1","h",{"children":[null,["$","$L8",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L9",null,{"children":["$","$2",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Личный кабинет — YOW Store"}],["$","meta","1",{"name":"description","content":"Интернет-магазин на шаблоне YOW поверх shop-django"}],["$","link","2",{"rel":"icon","href":"/yowcorp-preview/products/shop/favicon.ico?favicon.2vob68tjqpejf.ico","sizes":"256x256","type":"image/x-icon"}],["$","$La","3",{}]]}]}]}],null]}],"isPartial":"$@b","staleTime":"$7","varyParams":null},{"rsc":["$","$1","c",{"children":[null,["$","$Lc",null,{"parallelRouterKey":"children","template":["$","$Ld",null,{}]}]]}],"isPartial":"$@e","staleTime":"$7","varyParams":"$f"},{"rsc":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/yowcorp-preview/products/shop/_next/static/chunks/2948xfirlg3d2.css","precedence":"next"}],["$","script","script-0",{"src":"/yowcorp-preview/products/shop/_next/static/chunks/2wbgylte8fdk3.js","async":true}],["$","script","script-1",{"src":"/yowcorp-preview/products/shop/_next/static/chunks/0up473pgwhbx_.js","async":true}],["$","script","script-2",{"src":"/yowcorp-preview/products/shop/_next/static/chunks/1o8ytfw8n1ouk.js","async":true}]],["$","html",null,{"lang":"ru","suppressHydrationWarning":true,"children":[["$","head",null,{"children":["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$10"}}]}],["$","body",null,{"className":"min-h-dvh antialiased","children":[["$","$L11",null,{}],["$","$L12",null,{"children":["$","$Lc",null,{"parallelRouterKey":"children","template":["$","$Ld",null,{}],"notFound":[["$","$L13",null,{}],[]]}]}]]}]]}]]}],"isPartial":"$@14","staleTime":"$7","varyParams":null}],"isUpgradeableISRFallback":false,"a":"$@15","rootVaryParams":null,"needsRuntimeRequest":"$@16"}
+5:null
+7:300
+16:true
+7:C
+15:0
+b:"$undefined"
+e:"$undefined"
+14:"$undefined"
+6:"$undefined"

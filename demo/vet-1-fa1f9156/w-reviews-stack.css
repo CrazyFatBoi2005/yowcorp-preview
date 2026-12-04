@@ -1,0 +1,99 @@
+/* reviews-stack — колода отзывов. Своё, без внешних источников. */
+.w-reviews-stack {
+  --w-reviews-stack-card-bg: var(--w-card, color-mix(in srgb, var(--w-bg, #f4efe6) 88%, var(--w-fg, #1b1b1b)));
+  color: var(--w-fg, #1b1b1b);
+  font-family: var(--w-font-text, system-ui, sans-serif);
+  max-width: 36rem;
+  margin-inline: auto;
+}
+/* Без JS: горизонтальная лента со снапом */
+.w-reviews-stack-deck {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: min(85%, 30rem);
+  gap: 1rem;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  padding: .5rem .25rem 1.5rem;
+}
+.w-reviews-stack-card {
+  margin: 0;
+  scroll-snap-align: center;
+  background: var(--w-reviews-stack-card-bg);
+  border: 1px solid color-mix(in srgb, var(--w-fg, #1b1b1b) 14%, transparent);
+  border-radius: var(--w-radius, 1.25rem);
+  padding: clamp(1.25rem, 4vw, 2.25rem);
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  min-height: 15rem;
+  box-shadow: 0 1px 0 color-mix(in srgb, var(--w-fg, #1b1b1b) 8%, transparent), 0 18px 40px -24px color-mix(in srgb, var(--w-fg, #000) 45%, transparent);
+}
+.w-reviews-stack-stars { color: var(--w-accent, #d9472b); letter-spacing: .15em; font-size: 1.05rem; }
+.w-reviews-stack-quote {
+  margin: 0;
+  font-family: var(--w-font-display, Georgia, serif);
+  font-size: clamp(1.25rem, 3.6vw, 1.75rem);
+  line-height: 1.25;
+  flex: 1;
+  text-wrap: pretty;
+}
+.w-reviews-stack-author { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; font-size: .95rem; flex-wrap: wrap; }
+.w-reviews-stack-name { font-weight: 600; }
+.w-reviews-stack-meta { opacity: .6; }
+.w-reviews-stack-nav { display: none; }
+
+/* С JS: колода — все карточки в одной ячейке грида */
+.js .w-reviews-stack.is-ready .w-reviews-stack-deck {
+  grid-auto-flow: row;
+  grid-auto-columns: auto;
+  overflow: visible;
+  padding: 0 0 2.75rem;
+  touch-action: pan-y;
+}
+.js .w-reviews-stack.is-ready .w-reviews-stack-card {
+  --o: 0;
+  grid-area: 1 / 1;
+  transform-origin: 50% 100%;
+  transform: translate3d(calc(var(--o) * .6rem), calc(var(--o) * .9rem), 0) rotate(calc(var(--o) * 1.6deg)) scale(calc(1 - var(--o) * .045));
+  transition: transform .5s cubic-bezier(.2, .8, .2, 1), opacity .4s ease;
+  user-select: none;
+  cursor: grab;
+}
+.js .w-reviews-stack.is-ready .w-reviews-stack-card[data-far] { opacity: 0; }
+.js .w-reviews-stack.is-ready .w-reviews-stack-card.is-dragging { transition: none; cursor: grabbing; }
+.js .w-reviews-stack.is-ready .w-reviews-stack-card:not(.is-top) .w-reviews-stack-quote,
+.js .w-reviews-stack.is-ready .w-reviews-stack-card:not(.is-top) .w-reviews-stack-author { opacity: .35; }
+.js .w-reviews-stack.is-ready .w-reviews-stack-nav {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.25rem;
+}
+.w-reviews-stack-btn {
+  font: inherit;
+  font-size: 1.25rem;
+  width: 3rem;
+  height: 3rem;
+  border-radius: 50%;
+  border: 1px solid currentColor;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+  transition: background-color .2s, color .2s;
+}
+.w-reviews-stack-btn:hover, .w-reviews-stack-btn:focus-visible { background: var(--w-fg, #1b1b1b); color: var(--w-bg, #f4efe6); }
+.w-reviews-stack-count { font-variant-numeric: tabular-nums; min-width: 3.5rem; text-align: center; opacity: .7; }
+.w-reviews-stack-deck:focus-visible { outline: 2px solid var(--w-accent, #d9472b); outline-offset: 6px; border-radius: var(--w-radius, 1.25rem); }
+
+/* телефон: колода уже, сдвиг корешков меньше; всё, что вылетает вбок, обрезается по краю блока */
+@media (max-width: 640px) {
+  .js .w-reviews-stack.is-ready { overflow-x: clip; }
+  .js .w-reviews-stack.is-ready .w-reviews-stack-deck { padding-inline-end: 1.1rem; }
+  .js .w-reviews-stack.is-ready .w-reviews-stack-card {
+    transform: translate3d(calc(var(--o) * .35rem), calc(var(--o) * .8rem), 0) rotate(calc(var(--o) * 1.2deg)) scale(calc(1 - var(--o) * .04));
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .js .w-reviews-stack.is-ready .w-reviews-stack-card { transition: none; }
+}

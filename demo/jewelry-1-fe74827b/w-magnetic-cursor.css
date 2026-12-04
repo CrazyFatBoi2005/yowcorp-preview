@@ -1,0 +1,67 @@
+/* magnetic-cursor — по мотивам codrops/MagneticButtons, MIT License, Copyright (c) 2009 - 2020 Codrops (https://tympanus.net/codrops) */
+.w-magnetic-cursor { display: none; }
+[data-w-magnetic] { will-change: transform; }
+.w-magnetic-cursor-inner { display: inline-block; }
+
+/* Включается только скриптом и только на устройствах с мышью */
+.w-magnetic-cursor-on,
+.w-magnetic-cursor-on * { cursor: none !important; }
+.w-magnetic-cursor-on :is(input, textarea, select, [contenteditable="true"]) { cursor: auto !important; }
+
+.w-magnetic-cursor-on .w-magnetic-cursor {
+  display: block;
+  position: fixed;
+  left: 0;
+  top: 0;
+  z-index: 2147483000;
+  pointer-events: none;
+  color: var(--w-cursor, var(--w-fg, #111));
+  mix-blend-mode: var(--w-cursor-blend, normal);
+}
+.w-magnetic-cursor-dot,
+.w-magnetic-cursor-ring {
+  position: absolute;
+  left: 0;
+  top: 0;
+  border-radius: 50%;
+}
+.w-magnetic-cursor-dot {
+  width: 6px;
+  height: 6px;
+  margin: -3px 0 0 -3px;
+  background: currentColor;
+}
+.w-magnetic-cursor-ring {
+  width: 2.5rem;
+  height: 2.5rem;
+  margin: -1.25rem 0 0 -1.25rem;
+  display: grid;
+  place-items: center;
+}
+.w-magnetic-cursor-ring::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  border: 1.5px solid currentColor;
+  transition: transform .35s cubic-bezier(.2, .8, .2, 1), background-color .25s ease, border-color .25s ease, opacity .25s ease;
+}
+.w-magnetic-cursor-text {
+  position: relative;
+  font-family: var(--w-font-text, system-ui, sans-serif);
+  font-size: .75rem;
+  font-weight: 600;
+  letter-spacing: .02em;
+  white-space: nowrap;
+  color: var(--w-accent-fg, #fff);
+  opacity: 0;
+  transform: scale(.6);
+  transition: opacity .2s ease, transform .3s cubic-bezier(.2, .8, .2, 1);
+}
+.w-magnetic-cursor.is-hover .w-magnetic-cursor-ring::before { transform: scale(1.6); background-color: color-mix(in srgb, currentColor 12%, transparent); }
+.w-magnetic-cursor.has-text .w-magnetic-cursor-ring::before { transform: scale(2.5); background-color: var(--w-accent, #e4572e); border-color: var(--w-accent, #e4572e); }
+.w-magnetic-cursor.has-text .w-magnetic-cursor-text { opacity: 1; transform: none; }
+.w-magnetic-cursor.has-text .w-magnetic-cursor-dot,
+.w-magnetic-cursor.is-hover .w-magnetic-cursor-dot { opacity: 0; }
+.w-magnetic-cursor.is-down .w-magnetic-cursor-ring::before { transform: scale(.8); }
+.w-magnetic-cursor.is-hidden { opacity: 0; }

@@ -1,2 +1,5 @@
-# yowcorp-preview
-Portfolio showcase for YowCorp and the Music Avenue web demo
+# YowCorp — витрина для портфолио
+
+[Открыть сайт](https://crazyfatboi2005.github.io/yowcorp-preview/)
+
+Статическая сборка публичных страниц YowCorp и интерактивных демо. Код серверной части и данные рабочих аккаунтов не входят в сборку. Вход, заявки, генерация и оплата отключены.

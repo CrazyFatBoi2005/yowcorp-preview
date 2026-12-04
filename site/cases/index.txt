@@ -1,0 +1,46 @@
+1:"$Sreact.fragment"
+2:"/yowcorp-preview/_next/static/chunks/2e7b_jdsstfg_.js"
+3:"/yowcorp-preview/_next/static/chunks/31mr-eox9gbhe.js"
+4:"/yowcorp-preview/_next/static/chunks/0lu6bazuyts9-.js"
+5:I[62164,["$2","$3","$4"],"ToastProvider"]
+6:I[39756,["$2","$3","$4"],"default"]
+7:I[37457,["$2","$3","$4"],"default"]
+8:I[14929,["$2","$3","$4"],"ConfirmHost"]
+a:"/yowcorp-preview/_next/static/chunks/32pzyd5pl9cdo.js"
+b:"/yowcorp-preview/_next/static/chunks/2_r17ql17hw-5.js"
+c:"/yowcorp-preview/_next/static/chunks/3i7mc18rp7kh1.js"
+d:"/yowcorp-preview/_next/static/chunks/2ubypujp4g-39.js"
+e:I[82362,["$2","$3","$4","$a","$b","$c","$d"],"SiteShell"]
+f:I[93523,["$2","$3","$4","$a","$b","$c","$d"],"SiteHeader"]
+10:I[74172,["$2","$3","$4","$a","$b","$c","$d"],"SiteFooter"]
+19:"ViewportBoundary"
+1a:I[97367,["$2","$3","$4"],"$19"]
+1c:"MetadataBoundary"
+1d:I[97367,["$2","$3","$4"],"$1c"]
+1e:"$Sreact.suspense"
+20:I[68027,["$2","$3","$4"],"default",1]
+:HL["/yowcorp-preview/_next/static/chunks/30kgtccttzoz_.css","style"]
+:HL["/yowcorp-preview/_next/static/chunks/38_o-fopkbiji.css","style"]
+:HL["/yowcorp-preview/_next/static/chunks/0wbisja4t8lv8.css","style"]
+:HL["/yowcorp-preview/_next/static/media/07c7676b89ed2778-s.p.2bn3s6zvc0dyp.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/yowcorp-preview/_next/static/media/276a8f4fe816cb6b-s.p.2v2sz4qlut9s1.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/yowcorp-preview/_next/static/media/76b70a1dbe058eb5-s.p.1y4-pdgsjb-pw.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/yowcorp-preview/_next/static/media/82450a180bcad83c-s.p.0p-wng2nn8o-p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+12:X
+13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[["$","main",null,{"className":"relative isolate overflow-hidden","children":[["$","div",null,{"aria-hidden":true,"className":"pointer-events-none absolute inset-0 -z-10","children":["$","div",null,{"className":"absolute -top-40 -right-32 size-[36rem] rounded-full bg-accent/12 blur-3xl"}]}],["$","section",null,{"className":"mx-auto max-w-[90rem] px-4 pt-32 pb-20 md:px-10 md:pt-44","children":[["$","p",null,{"className":"flex items-center gap-3 text-xs tracking-[0.25em] text-muted uppercase","children":[["$","span",null,{"className":"h-px w-10 bg-accent"}]," Кейсы"]}],["$","h1",null,{"className":"font-display mt-4 max-w-5xl text-[clamp(2.6rem,7vw,6.5rem)] leading-[0.92] font-bold","children":["Задача, решение, ","$L14"]}],"$L15","$L16"]}]]}],["$L17"],"$L18"]}],"p":false,"v":null}}]]
+11:[["children",{"s":"cases","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$12"},"c":"$Q13"}]]
+9:[["children",{"s":"site","h":512,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/yowcorp-preview/_next/static/chunks/0wbisja4t8lv8.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/yowcorp-preview/_next/static/chunks/32pzyd5pl9cdo.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/yowcorp-preview/_next/static/chunks/2_r17ql17hw-5.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/yowcorp-preview/_next/static/chunks/3i7mc18rp7kh1.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/yowcorp-preview/_next/static/chunks/2ubypujp4g-39.js","async":true,"nonce":"$undefined"}]],["$","div",null,{"className":"site-root m-FEda_variable flex min-h-screen flex-col","children":["$","$Le",null,{"children":[["$","$Lf",null,{}],["$","div",null,{"className":"flex-1","children":["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","div",null,{"className":"border-t border-border px-4 py-4 text-center text-sm text-muted","children":"Демо для портфолио. Заявки, вход и оплата отключены."}],["$","$L10",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Q11"}]]
+0:{"P":null,"c":["","site","cases",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/yowcorp-preview/_next/static/chunks/30kgtccttzoz_.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/yowcorp-preview/_next/static/chunks/38_o-fopkbiji.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/yowcorp-preview/_next/static/chunks/2e7b_jdsstfg_.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/yowcorp-preview/_next/static/chunks/31mr-eox9gbhe.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/yowcorp-preview/_next/static/chunks/0lu6bazuyts9-.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ru","className":"CpULYq_variable","children":["$","body",null,{"className":"min-h-screen antialiased","children":["$","$L5",null,{"children":[["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}],["$","$L8",null,{}]]}]}]}]]}],"p":false,"v":null},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1a",null,{"children":"$L1b"}],["$","$L1d",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1e",null,{"name":"Next.Metadata","children":"$L1f"}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":false,"v":null}},"m":"$undefined","G":["$20",[["$","link","0",{"rel":"stylesheet","href":"/yowcorp-preview/_next/static/chunks/30kgtccttzoz_.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/yowcorp-preview/_next/static/chunks/38_o-fopkbiji.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"wqODQi509Q1NclfZoedZn"}
+21:"/yowcorp-preview/_next/static/chunks/04y_e-e67gl37.js"
+22:I[3989,["$2","$3","$4","$a","$b","$c","$d","$21"],"CasesList"]
+23:I[97367,["$2","$3","$4"],"OutletBoundary"]
+12:C
+14:["$","span",null,{"className":"text-accent","children":"результат"}]
+15:["$","p",null,{"className":"mt-6 max-w-2xl text-lg text-muted","children":"Что мы сделали для клиентов и что они говорят о работе с нами. Только реальные проекты и цифры."}]
+16:["$","$L22",null,{}]
+17:["$","script","script-0",{"src":"/yowcorp-preview/_next/static/chunks/04y_e-e67gl37.js","async":true,"nonce":"$undefined"}]
+18:["$","$L23",null,{"children":["$","$1e",null,{"name":"Next.MetadataOutlet","children":"$@24"}]}]
+1b:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+25:I[27201,["$2","$3","$4"],"IconMark"]
+1f:[["$","title","0",{"children":"Кейсы · YOW"}],["$","meta","1",{"name":"description","content":"Проекты YOW: задача, решение и результат. Отзывы клиентов."}],["$","meta","2",{"name":"robots","content":"noindex"}],["$","link","3",{"rel":"icon","href":"/yowcorp-preview/icon.svg?icon.37llhjb7-75f9.svg","sizes":"any","type":"image/svg+xml"}],["$","$L25","4",{}]]
+24:null

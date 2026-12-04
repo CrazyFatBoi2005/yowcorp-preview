@@ -1,0 +1,127 @@
+/* flip-gallery — Flip idea from "Grid Layout Animation" by Codrops, MIT, (c) 2009-2021 Codrops */
+.w-flip-gallery {
+  color: var(--w-fg, #161412);
+  font-family: var(--w-font-text, system-ui, sans-serif);
+}
+.w-flip-gallery-grid {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-auto-rows: 46vw;
+  gap: 8px;
+}
+.w-flip-gallery-item:nth-child(3n+1) { grid-column: span 2; }
+@media (min-width: 768px) {
+  .w-flip-gallery-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    grid-auto-rows: clamp(160px, 19vw, 300px);
+    gap: 12px;
+  }
+  .w-flip-gallery-item:nth-child(3n+1) { grid-column: auto; }
+  .w-flip-gallery-item:nth-child(6n+1) { grid-column: span 2; grid-row: span 2; }
+  .w-flip-gallery-item:nth-child(6n+5) { grid-row: span 2; }
+}
+.w-flip-gallery-item {
+  position: relative;
+  min-width: 0;
+}
+.w-flip-gallery-link {
+  display: block;
+  height: 100%;
+  overflow: hidden;
+  border-radius: var(--w-flip-gallery-radius, 3px);
+  background: color-mix(in srgb, var(--w-fg, #161412) 8%, transparent);
+  cursor: zoom-in;
+}
+.w-flip-gallery-img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform .9s cubic-bezier(.16, 1, .3, 1);
+}
+.w-flip-gallery-link:hover .w-flip-gallery-img { transform: scale(1.06); }
+.w-flip-gallery-img--flip { transition: none; }
+.w-flip-gallery-caption {
+  position: absolute;
+  left: 10px;
+  bottom: 10px;
+  max-width: calc(100% - 20px);
+  padding: 4px 8px;
+  border-radius: 2px;
+  background: var(--w-bg, #f3efe7);
+  color: var(--w-fg, #161412);
+  font-size: .75rem;
+  line-height: 1.3;
+  pointer-events: none;
+}
+@media (hover: hover) {
+  .w-flip-gallery-caption { opacity: 0; transform: translateY(6px); transition: opacity .3s, transform .3s; }
+  .w-flip-gallery-item:hover .w-flip-gallery-caption { opacity: 1; transform: none; }
+}
+
+.w-flip-gallery-view {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: grid;
+  place-items: center;
+  color: var(--w-fg, #161412);
+  font-family: var(--w-font-text, system-ui, sans-serif);
+  touch-action: pan-y;
+}
+.w-flip-gallery-view[hidden] { display: none; }
+.w-flip-gallery-veil {
+  position: absolute;
+  inset: 0;
+  background: var(--w-bg, #f3efe7);
+}
+.w-flip-gallery-frame {
+  position: relative;
+  width: min(92vw, calc(76svh * var(--w-flip-gallery-ar, 1.5)));
+  aspect-ratio: var(--w-flip-gallery-ar, 1.5);
+  max-height: 76svh;
+}
+.w-flip-gallery-frame .w-flip-gallery-img { position: absolute; inset: 0; cursor: zoom-out; }
+.w-flip-gallery-bar {
+  position: absolute;
+  left: 4vw;
+  right: 4vw;
+  bottom: max(16px, 3svh);
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  font-size: .875rem;
+}
+.w-flip-gallery-count {
+  font-variant-numeric: tabular-nums;
+  letter-spacing: .06em;
+  opacity: .6;
+}
+.w-flip-gallery-text { flex: 1; min-width: 0; }
+.w-flip-gallery-btn {
+  flex: none;
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  padding: 0;
+  border: 1px solid currentColor;
+  border-radius: 50%;
+  background: none;
+  color: inherit;
+  font: inherit;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: background-color .2s, color .2s;
+}
+.w-flip-gallery-btn:hover,
+.w-flip-gallery-btn:focus-visible { background: var(--w-fg, #161412); color: var(--w-bg, #f3efe7); }
+.w-flip-gallery-close { position: absolute; top: max(16px, 3svh); right: 4vw; }
+
+@media (prefers-reduced-motion: reduce) {
+  .w-flip-gallery-img, .w-flip-gallery-caption { transition: none; }
+  .w-flip-gallery-link:hover .w-flip-gallery-img { transform: none; }
+}

@@ -136,7 +136,23 @@
   });
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && cartEl.classList.contains('open')) closeCart(); });
 
-  $('#order').addEventListener('submit', function (e) { e.preventDefault(); });
+  $('#order').addEventListener('submit', function (e) {
+    e.preventDefault();
+    var f = e.target, name = f.name.value.trim(), phone = f.phone.value.trim();
+    var err = $('#orderErr');
+    if (!name || phone.replace(/\D/g, '').length < 10) { err.hidden = false; (name ? f.phone : f.name).focus(); return; }
+    err.hidden = true;
+    var lines = ['Здравствуйте! Хочу заказать в Music Avenue:', ''], sum = 0;
+    Object.keys(cart).forEach(function (id, i) {
+      var p = byId[id], n = cart[id];
+      if (p.price != null) sum += p.price * n;
+      lines.push((i + 1) + '. ' + p.name + ' × ' + n + ' — ' + (p.price != null ? money(p.price * n) : 'цена по запросу'));
+    });
+    lines.push('', 'Итого: ' + money(sum), 'Получение: ' + f.way.value);
+    if (f.addr.value.trim()) lines.push('Адрес / комментарий: ' + f.addr.value.trim());
+    lines.push('Имя: ' + name, 'Телефон: ' + phone, '', 'Подскажите, пожалуйста, есть ли всё в наличии?');
+    window.portfolioDemoNotice();
+  });
 
   /* ---------- Карточка товара ---------- */
   var modal = $('#pmodal'), cur = null, qty = 1;
@@ -147,7 +163,7 @@
     $('#pmBrand').textContent = p.brand;
     $('#pmName').textContent = p.name;
     $('#pmSub').textContent = p.sub;
-    $('#pmDesc').textContent = (p.desc ? p.desc + ' ' : '') + (p.note ? p.note + '. ' : '') + 'Позиция демонстрационного каталога.';
+    $('#pmDesc').textContent = (p.desc ? p.desc + ' ' : '') + (p.note ? p.note + '. ' : '') + 'Наличие и цвет уточним в WhatsApp или по телефону.';
     $('#pmPrice').innerHTML = priceHtml(p);
     $('#pmQty').textContent = qty;
     var src = $('#pmSrc');

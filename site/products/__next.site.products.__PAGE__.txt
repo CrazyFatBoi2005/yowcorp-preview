@@ -1,0 +1,49 @@
+1:"$Sreact.fragment"
+2:"/yowcorp-preview/_next/static/chunks/2e7b_jdsstfg_.js"
+3:"/yowcorp-preview/_next/static/chunks/31mr-eox9gbhe.js"
+4:"/yowcorp-preview/_next/static/chunks/0lu6bazuyts9-.js"
+5:I[62164,["$2","$3","$4"],"ToastProvider"]
+6:I[39756,["$2","$3","$4"],"default"]
+7:I[37457,["$2","$3","$4"],"default"]
+8:I[14929,["$2","$3","$4"],"ConfirmHost"]
+c:"/yowcorp-preview/_next/static/chunks/32pzyd5pl9cdo.js"
+d:"/yowcorp-preview/_next/static/chunks/2_r17ql17hw-5.js"
+e:"/yowcorp-preview/_next/static/chunks/3i7mc18rp7kh1.js"
+f:"/yowcorp-preview/_next/static/chunks/2ubypujp4g-39.js"
+10:I[82362,["$2","$3","$4","$c","$d","$e","$f"],"SiteShell"]
+11:I[93523,["$2","$3","$4","$c","$d","$e","$f"],"SiteHeader"]
+12:I[74172,["$2","$3","$4","$c","$d","$e","$f"],"SiteFooter"]
+18:"/yowcorp-preview/_next/static/chunks/1gyfpjbo9ruxj.js"
+19:I[48382,["$2","$3","$4","$c","$d","$e","$f","$18"],"ProductGrid"]
+1f:"ViewportBoundary"
+20:I[97367,["$2","$3","$4"],"$1f"]
+21:"MetadataBoundary"
+22:I[97367,["$2","$3","$4"],"$21"]
+23:"$Sreact.suspense"
+24:I[27201,["$2","$3","$4"],"IconMark"]
+:HL["/yowcorp-preview/_next/static/chunks/30kgtccttzoz_.css","style"]
+:HL["/yowcorp-preview/_next/static/chunks/38_o-fopkbiji.css","style"]
+:HL["/yowcorp-preview/_next/static/chunks/0wbisja4t8lv8.css","style"]
+a:X
+16:X
+16:C
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","main",null,{"className":"relative isolate overflow-hidden","children":[["$","div",null,{"aria-hidden":true,"className":"pointer-events-none absolute inset-0 -z-10","children":["$","div",null,{"className":"absolute -top-40 -right-32 size-[36rem] glow text-accent/12"}]}],["$","section",null,{"className":"mx-auto max-w-[90rem] px-4 pt-32 pb-12 md:px-10 md:pt-44","children":[["$","p",null,{"className":"flex items-center gap-3 text-xs tracking-[0.25em] text-muted uppercase","children":[["$","span",null,{"className":"h-px w-10 bg-accent"}]," Модули"]}],["$","h1",null,{"className":"font-display mt-4 max-w-5xl text-[clamp(2.6rem,7vw,6.5rem)] leading-[0.92] font-bold","children":["Всё для бизнеса ",["$","span",null,{"className":"text-accent","children":"в интернете"}]]}],["$","p",null,{"className":"mt-6 max-w-2xl text-lg text-muted","children":"Сайт, онлайн-запись, CRM и учёт, магазин, кабинет и приложение — делаем под ваш бизнес и связываем между собой. Начните с одного модуля или опишите всю задачу в брифе — соберём ТЗ и прототип."}],["$","$L19",null,{}]]}],["$","section",null,{"className":"mx-auto max-w-[90rem] px-4 py-16 md:px-10 md:py-24","children":["$L1a","$L1b"]}]]}],["$L1c"],"$L1d"]}],"p":"$@1e","v":null,"s":"$a"}}]]
+14:[["children",{"s":"products","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}],"p":"$@15","v":"$16","s":"$a"},"c":"$Q17"}]]
+b:[["children",{"s":"site","h":96,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/yowcorp-preview/_next/static/chunks/0wbisja4t8lv8.css","precedence":"next"}],["$","script","script-0",{"src":"/yowcorp-preview/_next/static/chunks/32pzyd5pl9cdo.js","async":true}],["$","script","script-1",{"src":"/yowcorp-preview/_next/static/chunks/2_r17ql17hw-5.js","async":true}],["$","script","script-2",{"src":"/yowcorp-preview/_next/static/chunks/3i7mc18rp7kh1.js","async":true}],["$","script","script-3",{"src":"/yowcorp-preview/_next/static/chunks/2ubypujp4g-39.js","async":true}]],["$","div",null,{"className":"site-root m-FEda_variable flex min-h-screen flex-col","children":["$","$L10",null,{"children":[["$","$L11",null,{}],["$","div",null,{"className":"flex-1","children":["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]}],["$","div",null,{"className":"border-t border-border px-4 py-4 text-center text-sm text-muted","children":"Демо для портфолио. Заявки, вход и оплата отключены."}],["$","$L12",null,{}]]}]}]]}],"p":"$@13","v":null,"s":"$a"},"c":"$Q14"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/yowcorp-preview/_next/static/chunks/30kgtccttzoz_.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/yowcorp-preview/_next/static/chunks/38_o-fopkbiji.css","precedence":"next"}],["$","script","script-0",{"src":"/yowcorp-preview/_next/static/chunks/2e7b_jdsstfg_.js","async":true}],["$","script","script-1",{"src":"/yowcorp-preview/_next/static/chunks/31mr-eox9gbhe.js","async":true}],["$","script","script-2",{"src":"/yowcorp-preview/_next/static/chunks/0lu6bazuyts9-.js","async":true}]],["$","html",null,{"lang":"ru","className":"CpULYq_variable","children":["$","body",null,{"className":"min-h-screen antialiased","children":["$","$L5",null,{"children":[["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}],["$","$L8",null,{}]]}]}]}]]}],"p":"$@9","v":null,"s":"$a"},"c":"$Qb"},"h":{"r":["$","$1","h",{"children":[null,["$","$L20",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L22",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$23",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Модули · YOW"}],["$","meta","1",{"name":"description","content":"Интернет-присутствие бизнеса под ключ: сайты, онлайн-запись, CRM и учёт, интернет-магазины, клиентские кабинеты и мобильные приложения — по отдельности или в связке."}],["$","meta","2",{"name":"robots","content":"noindex"}],["$","link","3",{"rel":"icon","href":"/yowcorp-preview/icon.svg?icon.37llhjb7-75f9.svg","sizes":"any","type":"image/svg+xml"}],["$","$L24","4",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@25","v":null,"s":"$a"}},"u":"$@26","b":"wqODQi509Q1NclfZoedZn"}
+27:I[22016,["$2","$3","$4","$c","$d","$e","$f","$18"],""]
+28:I[5014,["$2","$3","$4","$c","$d","$e","$f","$18"],"default"]
+29:I[97367,["$2","$3","$4"],"OutletBoundary"]
+1a:["$","ul",null,{"className":"grid gap-5 md:grid-cols-3","children":[["$","li","Под ваш бизнес",{"className":"rounded-[2rem] border border-border bg-surface p-7 md:p-9","children":[["$","p",null,{"className":"font-display text-xl font-bold","children":"Под ваш бизнес"}],["$","p",null,{"className":"mt-2 text-muted","children":"Каждую работу делаем заново под клиента — не перекрашиваем заготовку."}]]}],["$","li","Цена до старта",{"className":"rounded-[2rem] border border-border bg-surface p-7 md:p-9","children":[["$","p",null,{"className":"font-display text-xl font-bold","children":"Цена до старта"}],["$","p",null,{"className":"mt-2 text-muted","children":"У сайта — разработка и месячная плата известны сразу. У остальных модулей — смета до начала работ."}]]}],["$","li","Прогресс на виду",{"className":"rounded-[2rem] border border-border bg-surface p-7 md:p-9","children":[["$","p",null,{"className":"font-display text-xl font-bold","children":"Прогресс на виду"}],["$","p",null,{"className":"mt-2 text-muted","children":"Каждый этап, счёт и сообщение — в вашем кабинете, а не в чатах."}]]}]]}]
+1b:["$","div",null,{"className":"mt-14 flex flex-col gap-6 rounded-[2rem] bg-accent p-7 text-accent-fg md:flex-row md:items-center md:justify-between md:p-12","children":[["$","div",null,{"children":[["$","h2",null,{"className":"font-display text-[clamp(1.8rem,4vw,3rem)] leading-none font-bold","children":"Не нашли свой продукт?"}],["$","p",null,{"className":"mt-3 max-w-xl opacity-85","children":"Опишите задачу своими словами — за минуты соберём ТЗ, смету и кликабельный прототип."}]]}],["$","$L27",null,{"href":"/site/brief","className":"group inline-flex min-h-13 shrink-0 items-center gap-3 rounded-full bg-accent-fg pr-2 pl-6 font-semibold text-accent","children":["Описать задачу",["$","span",null,{"className":"grid size-9 place-items-center rounded-full bg-accent text-accent-fg transition-transform duration-500 group-hover:rotate-[-45deg]","children":["$","$L28",null,{"icon":{"name":"arrow-right","size":24,"node":[["path",{"d":"M5 12h14","key":"1ays0h"}],["path",{"d":"m12 5 7 7-7 7","key":"xquz4c"}]]},"className":"size-4","aria-hidden":true}]}]]}]]}]
+1c:["$","script","script-0",{"src":"/yowcorp-preview/_next/static/chunks/1gyfpjbo9ruxj.js","async":true}]
+1d:["$","$L29",null,{"children":["$","$23",null,{"name":"Next.MetadataOutlet","children":"$@2a"}]}]
+a:300
+2a:null
+26:true
+a:C
+15:"$undefined"
+13:"$undefined"
+9:"$undefined"
+25:"$undefined"
+1e:"$undefined"
